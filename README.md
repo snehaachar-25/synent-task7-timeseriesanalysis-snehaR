@@ -85,3 +85,4 @@ Python, pandas, statsmodels, Matplotlib, Seaborn, yfinance, Google Colab
 
 ## Author
 [Sneha R] - [www.linkedin.com/in/sneha-achar25]
+video Link : https://lnkd.in/p/gHjRCAee
